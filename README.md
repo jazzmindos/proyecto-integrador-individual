@@ -28,7 +28,6 @@ Sistema de gestión y reserva de turnos para clases de inglés orientadas a niñ
 ```text
 ## Estructura del repositorio
 
-```text
 proyecto-integrador-individual/
 ├── modulo1/
 │   ├── Diagrama de flujo.png                         # Flujo visual del proceso de reserva y validaciones

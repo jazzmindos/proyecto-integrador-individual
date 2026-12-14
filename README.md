@@ -3,7 +3,6 @@
 Sistema de gestión y reserva de turnos para clases de inglés orientadas a niños y adolescentes.
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-LTS-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-Versionado-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---

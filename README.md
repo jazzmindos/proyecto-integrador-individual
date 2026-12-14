@@ -7,7 +7,7 @@ Sistema de gestión y reserva de turnos para clases de inglés orientadas a niñ
 
 ---
 
-## Sobre el proyecto
+## Ficha del proyecto
 
 - **Plataforma:** SpeakUp Kids & Teens
 - **Rubro:** Educación — Clases particulares y apoyo escolar de inglés para niños y adolescentes.
@@ -26,7 +26,6 @@ Sistema de gestión y reserva de turnos para clases de inglés orientadas a niñ
 ## Estructura del repositorio
 
 ```text
-## Estructura del repositorio
 
 proyecto-integrador-individual/
 ├── modulo1/
@@ -51,7 +50,7 @@ node modulo2/motor-turnos.js
 
 ---
 
-## Autora
+## Desarrollado por:
 
 **Jazmín Goncalves**  
 *Proyecto Integrador — Fundación Pescar*

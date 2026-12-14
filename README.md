@@ -18,7 +18,7 @@ Sistema de gestión y reserva de turnos para clases de inglés orientadas a niñ
 ## Servicios y beneficios
 
 - **Apoyo Escolar de Inglés:** 60 min — $12.000
-- **Clases de Speaking / preparación de exámenes:** *(completar duración y valor)*
+- **Clases de Speaking / preparación de exámenes:** 90 min — $16.000
 - **Descuentos:** 15% de descuento automático para clientes VIP o utilizando el cupón `Plan Amigo`.
 
 ---

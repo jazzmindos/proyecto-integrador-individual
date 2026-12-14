@@ -26,14 +26,18 @@ Sistema de gestión y reserva de turnos para clases de inglés orientadas a niñ
 ## Estructura del repositorio
 
 ```text
+## Estructura del repositorio
+
+```text
 proyecto-integrador-individual/
 ├── modulo1/
-│   ├── Diagrama de flujo.png   # Flujo visual del proceso de reserva y validaciones
-│   └── pseudocodigo.txt        # Lógica paso a paso del sistema de turnos
+│   ├── Diagrama de flujo.png                         # Flujo visual del proceso de reserva y validaciones
+│   ├── Ficha de negocio y Diccionario de datos.pdf   # Definición del negocio, servicios y variables
+│   └── pseudocodigo_reserva.txt                              # Lógica paso a paso del sistema de turnos
 ├── modulo2/
-│   └── motor-turnos.js         # Motor de datos, cupos, descuentos y facturación
-├── .gitignore                  # Exclusión de archivos temporales y dependencias
-└── README.md                   # Documentación y presentación del proyecto
+│   └── motor-turnos.js                               # Motor de datos, cupos, descuentos y facturación
+├── .gitignore                                        # Exclusión de archivos temporales y dependencias
+└── README.md                                         # Documentación y presentación del proyecto
 ```
 
 ---
